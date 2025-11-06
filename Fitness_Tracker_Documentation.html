@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Fitness Tracker - Complete Guide</title>
+    <style>
+        body {
+            font-family: Calibri, Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 8.5in;
+            margin: 40px auto;
+            padding: 40px;
+            background: white;
+        }
+        h1 {
+            color: #667eea;
+            font-size: 28pt;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #764ba2;
+            font-size: 18pt;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            page-break-after: avoid;
+        }
+        h3 {
+            color: #667eea;
+            font-size: 14pt;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        p {
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+        ul, ol {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .page-break {
+            page-break-before: always;
+        }
+        .feature-box {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .url-box {
+            background: #e3f2fd;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+            font-size: 12pt;
+            text-align: center;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table th {
+            background: #667eea;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: bold;
+        }
+        table td {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        table tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+        .note {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 12px;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body contenteditable="true">
+
+<h1>FITNESS TRACKER APPLICATION</h1>
+
+<div class="url-box">
+    <strong>Live Application URL:</strong><br>
+    <a href="https://agentic-2eb6217c.vercel.app">https://agentic-2eb6217c.vercel.app</a>
+</div>
+
+<h2>1. INTRODUCTION</h2>
+
+<p>Welcome to the Fitness Tracker, a comprehensive web application designed to help you monitor and manage your daily fitness routine. This intuitive tool provides everything you need to track workouts, monitor nutrition, browse exercises, and visualize your progress over time.</p>
+
+<div class="feature-box">
+    <strong>Key Features:</strong>
+    <ul>
+        <li>Interactive dashboard with real-time statistics</li>
+        <li>Comprehensive workout logging system</li>
+        <li>Extensive exercise library with 12+ exercises</li>
+        <li>Nutrition tracking with macronutrient breakdown</li>
+        <li>Progress tracking with body measurements</li>
+    </ul>
+</div>
+
+<h3>Who Is This For?</h3>
+<p>The Fitness Tracker is designed for fitness enthusiasts of all levels - from beginners starting their fitness journey to experienced athletes looking to optimize their training and nutrition. Whether your goal is weight loss, muscle building, or general health improvement, this application provides the tools you need to succeed.</p>
+
+<div class="page-break"></div>
+
+<h2>2. DASHBOARD PAGE</h2>
+
+<p>The Dashboard is your central hub for monitoring your fitness progress. Upon opening the application, you'll be greeted with an overview of your current fitness statistics and quick access to all major features.</p>
+
+<h3>Dashboard Statistics</h3>
+
+<table>
+    <tr>
+        <th>Metric</th>
+        <th>Description</th>
+        <th>Purpose</th>
+    </tr>
+    <tr>
+        <td>Workouts This Week</td>
+        <td>Total number of logged workouts in the current week</td>
+        <td>Track weekly activity consistency</td>
+    </tr>
+    <tr>
+        <td>Calories Burned</td>
+        <td>Cumulative calories burned from all workouts</td>
+        <td>Monitor energy expenditure</td>
+    </tr>
+    <tr>
+        <td>Active Minutes</td>
+        <td>Total time spent exercising</td>
+        <td>Ensure adequate physical activity</td>
+    </tr>
+    <tr>
+        <td>Weekly Goal</td>
+        <td>Progress toward your weekly workout target (default: 5 workouts)</td>
+        <td>Maintain motivation and accountability</td>
+    </tr>
+</table>
+
+<h3>Visual Progress Bar</h3>
+<p>The dashboard features a dynamic progress bar that visualizes your advancement toward your weekly goal. The bar fills progressively as you log more workouts, providing instant visual feedback on your progress. The bar displays both the current count (e.g., "3 / 5") and fills to the corresponding percentage.</p>
+
+<h3>Quick Actions</h3>
+<p>Three prominent action buttons provide instant access to the most frequently used features:</p>
+<ul>
+    <li><strong>Log New Workout:</strong> Navigate directly to the workout logging interface</li>
+    <li><strong>Browse Exercises:</strong> Explore the comprehensive exercise library</li>
+    <li><strong>Track Nutrition:</strong> Jump to the nutrition tracking page</li>
+</ul>
+
+<h3>Daily Motivation</h3>
+<p>Each visit to the dashboard presents a fitness tip or motivational message to keep you inspired on your fitness journey. These tips rotate to provide fresh insights about exercise, nutrition, and healthy habits.</p>
+
+<div class="page-break"></div>
+
+<h2>3. WORKOUTS PAGE</h2>
+
+<p>The Workouts page is your comprehensive workout logging system. Here you can record all your exercise sessions, track different workout types, and review your complete workout history.</p>
+
+<h3>Logging a New Workout</h3>
+
+<p>To log a workout, click the "+ Add Workout" button in the top-right corner. This reveals a comprehensive form with the following fields:</p>
+
+<div class="feature-box">
+    <strong>Workout Form Fields:</strong>
+    <ul>
+        <li><strong>Workout Type:</strong> Select from Cardio, Strength Training, Yoga, HIIT, Cycling, Swimming, or Other</li>
+        <li><strong>Duration:</strong> Enter the total time spent exercising in minutes</li>
+        <li><strong>Calories Burned:</strong> Record your estimated or measured calorie expenditure</li>
+        <li><strong>Notes:</strong> Add personal observations, achievements, or how you felt during the workout</li>
+    </ul>
+</div>
+
+<h3>Workout Types Explained</h3>
+
+<table>
+    <tr>
+        <th>Type</th>
+        <th>Description</th>
+        <th>Examples</th>
+    </tr>
+    <tr>
+        <td>Cardio</td>
+        <td>Aerobic exercises that elevate heart rate</td>
+        <td>Running, jogging, brisk walking</td>
+    </tr>
+    <tr>
+        <td>Strength Training</td>
+        <td>Resistance exercises to build muscle</td>
+        <td>Weight lifting, bodyweight exercises</td>
+    </tr>
+    <tr>
+        <td>Yoga</td>
+        <td>Mind-body practice combining poses and breathing</td>
+        <td>Vinyasa, Hatha, Power yoga</td>
+    </tr>
+    <tr>
+        <td>HIIT</td>
+        <td>High-intensity interval training</td>
+        <td>Sprint intervals, circuit training</td>
+    </tr>
+    <tr>
+        <td>Cycling</td>
+        <td>Indoor or outdoor cycling activities</td>
+        <td>Spin class, road cycling, mountain biking</td>
+    </tr>
+    <tr>
+        <td>Swimming</td>
+        <td>Water-based aerobic exercise</td>
+        <td>Lap swimming, water aerobics</td>
+    </tr>
+</table>
+
+<h3>Workout History Table</h3>
+
+<p>All logged workouts are displayed in a chronological table, showing the most recent entries first. Each row displays:</p>
+<ul>
+    <li>Date of the workout</li>
+    <li>Type of exercise performed</li>
+    <li>Duration in minutes</li>
+    <li>Calories burned</li>
+    <li>Personal notes</li>
+    <li>Delete button for removing entries</li>
+</ul>
+
+<div class="note">
+    <strong>Tip:</strong> When deleting a workout, the dashboard statistics automatically update to reflect the change, ensuring your data remains accurate.
+</div>
+
+<div class="page-break"></div>
+
+<h2>4. EXERCISE LIBRARY PAGE</h2>
+
+<p>The Exercise Library is an extensive collection of 12 popular exercises, each with detailed information to help you perform them correctly and understand their benefits.</p>
+
+<h3>Featured Exercises</h3>
+
+<table>
+    <tr>
+        <th>Exercise</th>
+        <th>Category</th>
+        <th>Primary Benefits</th>
+        <th>Calories/10 min</th>
+    </tr>
+    <tr>
+        <td>Push-ups</td>
+        <td>Strength</td>
+        <td>Chest, shoulders, triceps development</td>
+        <td>30-50</td>
+    </tr>
+    <tr>
+        <td>Running</td>
+        <td>Cardio</td>
+        <td>Cardiovascular endurance, calorie burn</td>
+        <td>100-150</td>
+    </tr>
+    <tr>
+        <td>Squats</td>
+        <td>Strength</td>
+        <td>Leg and glute strengthening</td>
+        <td>40-60</td>
+    </tr>
+    <tr>
+        <td>Plank</td>
+        <td>Strength</td>
+        <td>Core stability and strength</td>
+        <td>20-30</td>
+    </tr>
+    <tr>
+        <td>Jumping Jacks</td>
+        <td>Cardio</td>
+        <td>Full-body warm-up, coordination</td>
+        <td>100-150</td>
+    </tr>
+    <tr>
+        <td>Lunges</td>
+        <td>Strength</td>
+        <td>Leg strength, balance</td>
+        <td>35-50</td>
+    </tr>
+    <tr>
+        <td>Burpees</td>
+        <td>Cardio</td>
+        <td>Full-body conditioning, explosiveness</td>
+        <td>100-150</td>
+    </tr>
+    <tr>
+        <td>Yoga Flow</td>
+        <td>Flexibility</td>
+        <td>Flexibility, stress relief, mindfulness</td>
+        <td>40-60</td>
+    </tr>
+    <tr>
+        <td>Bicycle Crunches</td>
+        <td>Strength</td>
+        <td>Ab and oblique development</td>
+        <td>25-40</td>
+    </tr>
+    <tr>
+        <td>Mountain Climbers</td>
+        <td>Cardio</td>
+        <td>Core strength, cardiovascular fitness</td>
+        <td>80-100</td>
+    </tr>
+    <tr>
+        <td>Deadlifts</td>
+        <td>Strength</td>
+        <td>Full posterior chain development</td>
+        <td>50-70</td>
+    </tr>
+    <tr>
+        <td>Swimming</td>
+        <td>Cardio</td>
+        <td>Low-impact full-body workout</td>
+        <td>100-175</td>
+    </tr>
+</table>
+
+<h3>Exercise Categories</h3>
+
+<p>Exercises are color-coded by category for easy identification:</p>
+<ul>
+    <li><strong>Cardio (Red):</strong> Exercises that primarily improve cardiovascular fitness and burn calories</li>
+    <li><strong>Strength (Green):</strong> Resistance exercises that build muscle and increase strength</li>
+    <li><strong>Flexibility (Blue):</strong> Activities that enhance range of motion and reduce stress</li>
+</ul>
+
+<h3>Exercise Tips Section</h3>
+
+<p>The page includes essential exercise guidelines:</p>
+<ol>
+    <li>Always warm up for 5-10 minutes before starting your workout</li>
+    <li>Focus on proper form over speed or weight</li>
+    <li>Stay hydrated throughout your workout</li>
+    <li>Listen to your body and rest when needed</li>
+    <li>Cool down and stretch after your workout</li>
+    <li>Gradually increase intensity as you build strength</li>
+</ol>
+
+<div class="page-break"></div>
+
+<h2>5. NUTRITION PAGE</h2>
+
+<p>The Nutrition page provides comprehensive meal tracking with detailed macronutrient monitoring. Understanding your nutritional intake is crucial for achieving fitness goals, whether you're building muscle, losing fat, or improving overall health.</p>
+
+<h3>Daily Summary Dashboard</h3>
+
+<p>At the top of the page, four statistics cards display your current day's totals:</p>
+<ul>
+    <li><strong>Total Calories:</strong> Sum of all calories consumed today</li>
+    <li><strong>Protein (grams):</strong> Total protein intake for muscle building and repair</li>
+    <li><strong>Carbohydrates (grams):</strong> Total carbs for energy</li>
+    <li><strong>Fats (grams):</strong> Total fats for hormone production and nutrient absorption</li>
+</ul>
+
+<h3>Logging Meals</h3>
+
+<p>Click "+ Add Meal" to open the meal logging form. The form includes:</p>
+
+<div class="feature-box">
+    <strong>Meal Entry Fields:</strong>
+    <ul>
+        <li><strong>Meal Type:</strong> Breakfast, Lunch, Dinner, or Snack</li>
+        <li><strong>Meal Name:</strong> Description (e.g., "Grilled Chicken Salad")</li>
+        <li><strong>Calories:</strong> Total energy content</li>
+        <li><strong>Protein (g):</strong> Protein content in grams</li>
+        <li><strong>Carbs (g):</strong> Carbohydrate content in grams</li>
+        <li><strong>Fats (g):</strong> Fat content in grams</li>
+    </ul>
+</div>
+
+<h3>Today's Meals Table</h3>
+
+<p>All meals logged for the current day appear in an organized table showing all nutritional details. Each entry can be deleted if entered incorrectly.</p>
+
+<h3>Nutrition Guidelines</h3>
+
+<p>The page includes evidence-based nutritional recommendations:</p>
+
+<table>
+    <tr>
+        <th>Macronutrient</th>
+        <th>Daily Recommendation</th>
+        <th>Purpose</th>
+    </tr>
+    <tr>
+        <td>Protein</td>
+        <td>0.8-1g per pound of body weight</td>
+        <td>Muscle building, repair, and maintenance</td>
+    </tr>
+    <tr>
+        <td>Carbohydrates</td>
+        <td>45-65% of daily calories</td>
+        <td>Primary energy source for workouts</td>
+    </tr>
+    <tr>
+        <td>Fats</td>
+        <td>20-35% of daily calories</td>
+        <td>Hormone production, vitamin absorption</td>
+    </tr>
+    <tr>
+        <td>Water</td>
+        <td>8-10 glasses daily</td>
+        <td>Hydration, metabolism, recovery</td>
+    </tr>
+</table>
+
+<div class="note">
+    <strong>Note:</strong> These are general guidelines. Individual needs vary based on age, gender, activity level, and fitness goals. Consider consulting a nutritionist for personalized advice.
+</div>
+
+<div class="page-break"></div>
+
+<h2>6. PROGRESS PAGE</h2>
+
+<p>The Progress page is your personal fitness journal, allowing you to track body composition changes, measurements, and overall transformation over time.</p>
+
+<h3>Current Stats Overview</h3>
+
+<p>Four prominent statistics cards display your most recent measurements:</p>
+<ul>
+    <li><strong>Current Weight:</strong> Your latest recorded weight in pounds</li>
+    <li><strong>Body Fat Percentage:</strong> Current body composition measurement</li>
+    <li><strong>Weight Change:</strong> Difference between first and latest entry (shows gain/loss)</li>
+    <li><strong>Total Entries:</strong> Number of progress records you've logged</li>
+</ul>
+
+<h3>Logging Progress Entries</h3>
+
+<p>Click "+ Add Entry" to open the comprehensive progress tracking form:</p>
+
+<div class="feature-box">
+    <strong>Progress Entry Fields:</strong>
+
+    <p><strong>Body Composition:</strong></p>
+    <ul>
+        <li>Weight (pounds)</li>
+        <li>Body Fat Percentage</li>
+    </ul>
+
+    <p><strong>Body Measurements (inches):</strong></p>
+    <ul>
+        <li>Chest circumference</li>
+        <li>Waist measurement</li>
+        <li>Hip measurement</li>
+        <li>Arm circumference</li>
+    </ul>
+
+    <p><strong>Notes:</strong></p>
+    <ul>
+        <li>Personal observations</li>
+        <li>How you're feeling</li>
+        <li>Energy levels</li>
+        <li>Any other relevant information</li>
+    </ul>
+</div>
+
+<h3>Progress History Table</h3>
+
+<p>All progress entries are displayed in reverse chronological order (newest first). The comprehensive table includes:</p>
+<ul>
+    <li>Entry date</li>
+    <li>Weight measurement</li>
+    <li>Body fat percentage</li>
+    <li>All body measurements (chest, waist, hips, arms)</li>
+    <li>Personal notes</li>
+    <li>Delete option for each entry</li>
+</ul>
+
+<h3>Progress Tracking Best Practices</h3>
+
+<p>The page includes expert tips for accurate tracking:</p>
+<ol>
+    <li><strong>Consistency is Key:</strong> Weigh yourself at the same time each day, preferably in the morning after using the bathroom and before eating</li>
+    <li><strong>Weekly Photos:</strong> Take progress photos monthly to see visual changes that scales might miss</li>
+    <li><strong>Muscle vs. Fat:</strong> Remember that muscle weighs more than fat; don't rely solely on scale weight</li>
+    <li><strong>Holistic View:</strong> Focus on how you feel, your energy levels, and fitness improvements, not just numbers</li>
+    <li><strong>Non-Scale Victories:</strong> Celebrate improvements in strength, endurance, mood, and sleep quality</li>
+    <li><strong>Patience:</strong> Sustainable progress takes time; avoid comparing short-term fluctuations</li>
+</ol>
+
+<h3>Understanding Body Measurements</h3>
+
+<p>When taking measurements, follow these guidelines for accuracy:</p>
+<ul>
+    <li><strong>Chest:</strong> Measure around the fullest part, keeping the tape level</li>
+    <li><strong>Waist:</strong> Measure at the narrowest point, typically above the belly button</li>
+    <li><strong>Hips:</strong> Measure around the widest part of the buttocks</li>
+    <li><strong>Arms:</strong> Measure around the largest part of the upper arm (flexed or relaxed, but stay consistent)</li>
+</ul>
+
+<div class="page-break"></div>
+
+<h2>7. TECHNICAL SPECIFICATIONS</h2>
+
+<h3>Application Technology</h3>
+
+<p>The Fitness Tracker is built using modern web technologies:</p>
+<ul>
+    <li><strong>Framework:</strong> Next.js 14 (React-based framework)</li>
+    <li><strong>Language:</strong> TypeScript for type-safe code</li>
+    <li><strong>Styling:</strong> Custom CSS with gradient themes</li>
+    <li><strong>Data Storage:</strong> Browser localStorage for persistent data</li>
+    <li><strong>Deployment:</strong> Vercel cloud platform for global accessibility</li>
+</ul>
+
+<h3>Data Persistence</h3>
+
+<p>All your fitness data is stored locally in your browser using localStorage technology. This means:</p>
+<ul>
+    <li>Your data remains private and never leaves your device</li>
+    <li>No account creation or login required</li>
+    <li>Data persists between sessions</li>
+    <li>Works offline after initial load</li>
+    <li>Data is browser-specific (different browsers maintain separate data)</li>
+</ul>
+
+<div class="note">
+    <strong>Important:</strong> Clearing your browser data will erase all saved fitness information. Consider exporting or backing up important data periodically.
+</div>
+
+<h3>Responsive Design</h3>
+
+<p>The application is fully responsive and works seamlessly across:</p>
+<ul>
+    <li>Desktop computers (optimal viewing experience)</li>
+    <li>Tablets (iPad, Android tablets)</li>
+    <li>Mobile phones (iOS and Android)</li>
+</ul>
+
+<h3>Browser Compatibility</h3>
+
+<p>The Fitness Tracker works in all modern browsers:</p>
+<ul>
+    <li>Google Chrome (recommended)</li>
+    <li>Mozilla Firefox</li>
+    <li>Safari (macOS and iOS)</li>
+    <li>Microsoft Edge</li>
+</ul>
+
+<h2>8. GETTING STARTED GUIDE</h2>
+
+<h3>Step 1: Access the Application</h3>
+<p>Navigate to <strong>https://agentic-2eb6217c.vercel.app</strong> in your web browser. Bookmark this URL for easy access.</p>
+
+<h3>Step 2: Set Your Weekly Goal</h3>
+<p>The default weekly goal is 5 workouts. This is automatically tracked on the dashboard.</p>
+
+<h3>Step 3: Log Your First Workout</h3>
+<ol>
+    <li>Click "Log New Workout" on the dashboard or navigate to the Workouts page</li>
+    <li>Fill out the workout form with your exercise details</li>
+    <li>Click "Save Workout" to record your session</li>
+    <li>Watch your dashboard statistics update automatically</li>
+</ol>
+
+<h3>Step 4: Track Your Nutrition</h3>
+<ol>
+    <li>Navigate to the Nutrition page</li>
+    <li>Click "+ Add Meal"</li>
+    <li>Enter your meal details and macronutrients</li>
+    <li>Monitor your daily totals at the top of the page</li>
+</ol>
+
+<h3>Step 5: Record Your Progress</h3>
+<ol>
+    <li>Visit the Progress page</li>
+    <li>Click "+ Add Entry"</li>
+    <li>Enter your current weight, body fat, and measurements</li>
+    <li>Add notes about how you're feeling</li>
+    <li>Save your entry to track changes over time</li>
+</ol>
+
+<h3>Step 6: Explore the Exercise Library</h3>
+<p>Browse the Exercise Library page to discover new exercises, learn proper technique, and understand calorie burn estimates for different activities.</p>
+
+<h2>9. TIPS FOR SUCCESS</h2>
+
+<h3>Consistency Over Perfection</h3>
+<p>The most important factor in achieving fitness goals is consistency. It's better to exercise 3-4 times per week consistently than to have an intense week followed by no activity. Use the tracker daily to build sustainable habits.</p>
+
+<h3>Set Realistic Goals</h3>
+<p>Start with achievable targets and progressively increase difficulty. The weekly goal of 5 workouts is a great starting point for most people.</p>
+
+<h3>Track Everything</h3>
+<p>The more data you log, the better you'll understand your patterns and progress. Track workouts, nutrition, and body measurements regularly.</p>
+
+<h3>Listen to Your Body</h3>
+<p>While tracking is important, don't let it override your body's signals. Rest when needed, adjust your routine based on energy levels, and seek medical advice for any concerns.</p>
+
+<h3>Celebrate Small Wins</h3>
+<p>Acknowledge every workout logged, every healthy meal tracked, and every progress entry recorded. These small actions compound into major results over time.</p>
+
+<div class="note">
+    <strong>Remember:</strong> This tracker is a tool to support your fitness journey, not dictate it. Use it in a way that empowers and motivates you, not in a way that creates stress or anxiety.
+</div>
+
+<h2>10. FREQUENTLY ASKED QUESTIONS</h2>
+
+<h3>Q: How do I export my data?</h3>
+<p>A: Currently, data is stored locally in your browser. To back up your data, you can use browser developer tools to export localStorage. Future versions may include an export feature.</p>
+
+<h3>Q: Can I use this across multiple devices?</h3>
+<p>A: Data is stored locally per browser, so different devices maintain separate data. Consider manually syncing key metrics or using one primary device for tracking.</p>
+
+<h3>Q: What if I accidentally delete an entry?</h3>
+<p>A: Deletions are permanent and cannot be undone. Be careful when clicking delete buttons. Consider double-checking before confirming deletions.</p>
+
+<h3>Q: How accurate are the calorie estimates?</h3>
+<p>A: Calorie burns vary based on intensity, body weight, fitness level, and other factors. Use the provided estimates as guidelines and adjust based on your experience.</p>
+
+<h3>Q: Can I change my weekly workout goal?</h3>
+<p>A: The current version has a default goal of 5 workouts per week. You can mentally adjust this target based on your personal goals.</p>
+
+<h3>Q: Is my data private?</h3>
+<p>A: Yes! All data is stored locally in your browser and never transmitted to any server. Your fitness information remains completely private.</p>
+
+<h2>CONCLUSION</h2>
+
+<p>Congratulations on taking control of your fitness journey with this comprehensive tracker! Whether you're just beginning or you're a seasoned athlete, consistent tracking and monitoring are key to achieving your goals.</p>
+
+<p>Remember that fitness is a lifelong journey, not a destination. Use this tool to stay accountable, celebrate your progress, and build sustainable healthy habits. Every workout logged, every meal tracked, and every measurement recorded brings you one step closer to the healthiest version of yourself.</p>
+
+<p><strong>Stay consistent. Stay motivated. Stay strong.</strong></p>
+
+<div class="url-box">
+    <strong>Access Your Fitness Tracker:</strong><br>
+    <a href="https://agentic-2eb6217c.vercel.app">https://agentic-2eb6217c.vercel.app</a>
+</div>
+
+<hr style="margin: 40px 0; border: none; border-top: 2px solid #667eea;">
+
+<p style="text-align: center; color: #666; font-size: 10pt;">
+    <em>This document is editable. You can modify any section to personalize it for your needs.<br>
+    To save as a Word file, open this HTML file in a web browser, select all content, copy, and paste into Microsoft Word.</em>
+</p>
+
+</body>
+</html>
